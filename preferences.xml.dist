@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Preferences of the GT-1 Fx FloorBoard application. -->
+<Preferences>
+	<General>
+		<Application version="20250415"/>
+		<Donate url="false"/>
+		<Files dir=""/>
+		<Help url="help/help.html"/>
+		<Start count="1"/>
+	</General>
+	<Language>
+		<Locale select="0"/>
+	</Language>
+	<Midi>
+		<BulkFinish patch="4"/>
+		<BulkStart patch="1"/>
+		<DBug bool="false"/>
+		<Delay set="1"/>
+		<Device bool="true"/>
+		<MidiIn device="GT-1"/>
+		<MidiOut device="GT-1"/>
+		<TxCh set="1"/>
+	</Midi>
+	<Scheme>
+		<Style select="1"/>
+		<Colour select="0"/>
+	</Scheme>
+	<Window>
+		<AutoScale bool="true"/>
+		<Collapsed width="1330" bool="true"/>
+    <Font ratio="1.00"/>
+		<Position x="10" y="10"/>
+		<Restore sidepanel="true" window="true"/>
+		<Scale ratio="1.00"/>
+		<Single bool="true"/>
+		<Size width="1330" height="540"/>
+		<Splash bool="true"/>
+	</Window>
+</Preferences>
